@@ -1,0 +1,13 @@
+# CalculiX solver output (binary / large — fully regenerable from gen.py + the .inp decks)
+*.frd
+*.vtu
+*.dat
+*.cvg
+*.sta
+*.12d
+*.pvd
+spooles.out
+
+# Python
+__pycache__/
+*.pyc
